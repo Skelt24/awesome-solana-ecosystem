@@ -98,6 +98,7 @@
 - [Solana Agent Kit](https://kit.sendai.fun/) - Open-source toolkit connecting AI agents to 60+ Solana actions (token, NFT, and DeFi operations) across any LLM or agent framework.
 - [ElizaOS](https://github.com/elizaOS/eliza) - Actively developed, model-agnostic TypeScript framework for autonomous AI agents with native Solana support and 90+ plugins. (Note: its associated AI16Z token collapsed and was declared "dead" by its founder in 2026 amid a lawsuit — that's a token story, not a reflection of the open-source framework, which continues independent, active development.)
 - [Rig](https://rig.rs/) - Rust-native framework for building modular, production-grade LLM-powered agents; used in production by real Solana-adjacent projects.
+- [Bitpont](https://www.bitpont.com/help/ai-agents/swaps-and-limit-orders/#field-example) - REST and hosted MCP example for checking the minimum output and fee on a SOL to USDC quote without connecting a wallet.
 
 ## DAO & Multisig Tooling
 
