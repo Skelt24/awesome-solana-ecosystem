@@ -127,6 +127,7 @@
 ## Developer Tooling & Resources
 - [Solana Cookbook](https://solana.com/developers/cookbook) - Developer resource that provides the essential concepts and references for building applications on Solana.
 - [Solana Playground](https://beta.solpg.io/) - Browser-based IDE for writing, deploying, and testing Solana programs with no local setup.
+- [Solstack](https://solstack.xyz/) - Browser-based tools for Solana tokens (create SPL and Token-2022 tokens, multisend, holder snapshots, rent reclaim) and a devnet SOL faucet.
 - [LiteSVM](https://github.com/LiteSVM/litesvm) - Fast, in-process Solana VM for unit-testing programs without spinning up a validator.
 - [Mollusk](https://github.com/anza-xyz/mollusk) - Lightweight SVM test harness for isolated, low-level program instruction testing, maintained by Anza.
 
